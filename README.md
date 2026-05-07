@@ -59,7 +59,7 @@ _(Note: You can check the other blog files in the root directory: `blog-3.md` an
 **Clone the repository:**
 
 ```
-git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
+git clone [https://github.com/Sahidulislam05/Problem-Solving-with-TypeScript](https://github.com/Sahidulislam05/Problem-Solving-with-TypeScript)
 ```
 
 **Install dependencies:**
